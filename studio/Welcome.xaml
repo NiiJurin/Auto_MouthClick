@@ -1,0 +1,32 @@
+<Viewbox xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" Width="278" Height="115">
+  <Canvas Width="292" Height="118">
+    <Ellipse Width="165" Height="91" Fill="{DynamicResource Soft}" Opacity=".72" Canvas.Left="64" Canvas.Top="10"/>
+    <Path Data="M14,76 Q-3,27 49,30 C93,33 73,105 130,99 S240,102 268,42" Stroke="#72B6A7" StrokeThickness="2" StrokeDashArray="2,4" StrokeDashCap="Round"/>
+    <Border Canvas.Left="37" Canvas.Top="23" Width="97" Height="70" CornerRadius="10" Background="{DynamicResource Paper}" BorderBrush="#9CCAC2" BorderThickness="1.4">
+      <Border.RenderTransform><RotateTransform Angle="-8" CenterX="48" CenterY="35"/></Border.RenderTransform>
+      <Canvas>
+        <Path Data="M0,18 H95" Stroke="#A5CFC5" StrokeThickness="1.3"/>
+        <Ellipse Width="5" Height="5" Fill="#56BBA6" Canvas.Left="9" Canvas.Top="7"/>
+        <Ellipse Width="5" Height="5" Fill="#C8DFDB" Canvas.Left="18" Canvas.Top="7"/>
+        <Rectangle Width="60" Height="5" RadiusX="2" RadiusY="2" Canvas.Left="12" Canvas.Top="29" Fill="{DynamicResource Stroke}"/>
+        <Rectangle Width="40" Height="5" RadiusX="2" RadiusY="2" Canvas.Left="12" Canvas.Top="40" Fill="{DynamicResource Stroke}"/>
+        <Rectangle Width="33" Height="9" RadiusX="3" RadiusY="3" Canvas.Left="52" Canvas.Top="50" Fill="#119C81"/>
+      </Canvas>
+    </Border>
+    <Border Canvas.Left="168" Canvas.Top="15" Width="82" Height="70" CornerRadius="11" Background="{DynamicResource Paper}" BorderBrush="#A6BDE0" BorderThickness="1.4">
+      <Border.RenderTransform><RotateTransform Angle="9" CenterX="41" CenterY="35"/></Border.RenderTransform>
+      <Canvas>
+        <Path Data="M0,15 H80" Stroke="#ABC0E2" StrokeThickness="1.4"/>
+        <Ellipse Width="4.5" Height="4.5" Fill="#7798D2" Canvas.Left="9" Canvas.Top="5.5"/>
+        <Ellipse Width="36" Height="36" Fill="#10796B" Canvas.Left="23" Canvas.Top="23"/>
+        <Path Data="M41,28 L45,37 55,37 47,44 50,54 41,48 32,54 35,44 27,37 37,37 Z" Fill="#FFCC60"/>
+      </Canvas>
+    </Border>
+    <Path Data="M109,51 C127,18 156,13 186,42" Stroke="#259B84" StrokeThickness="2.6" StrokeDashArray="2,2.6" StrokeDashCap="Round"/>
+    <Path Data="M174,42 L187,43 185,31" Stroke="#259B84" StrokeThickness="2.6" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+    <Path Data="M142,52 L148,43 M133,53 L129,43 M124,60 L114,58" Stroke="#EBAB3F" StrokeThickness="3" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+    <Path Data="M132,61 L176,77 158,83 172,98 163,106 149,90 142,108 Z" Stroke="{DynamicResource Paper}" StrokeThickness="4" StrokeLineJoin="Round" Fill="#0B806D"/>
+    <Path Data="M262,74 V86 M256,80 H268 M23,15 V23 M19,19 H27" Stroke="#77B4A6" StrokeThickness="2" StrokeStartLineCap="Round" StrokeEndLineCap="Round"/>
+    <Ellipse Width="7" Height="7" Fill="#F4B958" Canvas.Left="14" Canvas.Top="76"/>
+  </Canvas>
+</Viewbox>
